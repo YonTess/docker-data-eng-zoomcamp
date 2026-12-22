@@ -1,3 +1,11 @@
+"""
+File inspection utility script.
+
+Traverses the current working directory and prints the contents of all
+regular files found, excluding the script itself. Useful for quick
+inspection of small text files in a directory.
+"""
+
 # Import the Path class from pathlib module for object-oriented path handling
 from pathlib import Path
 

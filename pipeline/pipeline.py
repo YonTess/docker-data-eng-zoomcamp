@@ -1,3 +1,18 @@
+"""
+Parquet file generation demo script.
+
+Creates a small sample DataFrame and writes it to Parquet format.
+Accepts a month parameter from the command line and uses it to generate
+a uniquely-named output file.
+
+Usage:
+    python pipeline.py <month>
+
+Example:
+    python pipeline.py 12
+    # Generates output_12.parquet
+"""
+
 # Import sys module to access command-line arguments
 import sys
 # Import pandas library for data manipulation and analysis
